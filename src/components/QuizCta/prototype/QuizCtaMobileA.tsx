@@ -49,7 +49,7 @@ export function QuizCtaMobileA() {
           onClick={openQuiz}
           data-test-id="quiz-cta-b-mobile-a-btn"
         >
-          <Message id="quiz.heading" />
+          <Message id="quiz.ctaButton" />
           <Arrow />
         </Button>
       </motion.div>

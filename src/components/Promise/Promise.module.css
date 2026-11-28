@@ -72,7 +72,7 @@
   }
 
   [lang^="he"] .title {
-    font-size: 28px;
+    font-size: 32px;
   }
 
   .line {
@@ -86,8 +86,11 @@
     gap: 40px;
   }
 
-  .title,
-  [lang^="he"] .title {
+  .title {
     font-size: clamp(48px, 5.5vw, 84px);
+  }
+
+  [lang^="he"] .title {
+    font-size: clamp(52px, 6vw, 92px);
   }
 }

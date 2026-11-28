@@ -296,6 +296,6 @@ button {
 @media (max-width: 1200px) {
   :root {
     --header-h: 84px;
-    --page-top: 54px;
+    --page-top: calc(var(--header-h) + 24px);
   }
 }

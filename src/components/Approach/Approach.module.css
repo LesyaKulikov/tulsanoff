@@ -50,11 +50,15 @@
   }
 
   .carousel .card {
-    min-height: 360px;
+    min-height: 300px;
   }
 
   :global(html[lang^='ru']) .carousel .title {
     font-size: clamp(16px, 5vw, 20px);
+  }
+
+  :global(html[lang^='he']) .carousel .title {
+    font-size: clamp(18px, 5.5vw, 22px);
   }
 
   .dots {
@@ -202,6 +206,10 @@
   overflow-wrap: anywhere;
 }
 
+:global(html[lang^='he']) .title {
+  font-size: 22px;
+}
+
 .body {
   font-size: 15px;
   line-height: 1.55;
@@ -221,6 +229,10 @@
 
   .title {
     font-size: 24px;
+  }
+
+  :global(html[lang^='he']) .title {
+    font-size: 26px;
   }
 
   .body {

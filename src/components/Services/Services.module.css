@@ -106,10 +106,15 @@
 
   .category,
   .categoryActive {
-    font-size: 16px;
+    font-size: 13px;
     min-height: 48px;
     flex: 0 0 auto;
     max-width: 100%;
+  }
+
+  :global(html[lang^='he']) .category,
+  :global(html[lang^='he']) .categoryActive {
+    font-size: 17px;
   }
 
   .services .grid {
@@ -237,9 +242,17 @@
     letter-spacing var(--dur-base) var(--ease);
 }
 
+:global(html[lang^='he']) .label {
+  font-size: 17px;
+}
+
 @media (max-width: 720px) {
   .label {
     font-size: 12px;
+  }
+
+  :global(html[lang^='he']) .label {
+    font-size: 14px;
   }
 
   .labelBar {

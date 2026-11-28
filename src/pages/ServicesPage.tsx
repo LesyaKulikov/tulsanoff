@@ -25,7 +25,7 @@ export function ServicesPage() {
       {layout === 'masonry' ? <ServicesMasonry /> : <ServicesGrid />}
       <div style={{ padding: '24px var(--gutter) 0', display: 'flex', justifyContent: 'flex-start' }}>
         <Button variant="primary" onClick={openQuiz} data-test-id="services-quiz-link">
-          <Message id="quiz.heading" />
+          <Message id="quiz.ctaButton" />
           <Arrow />
         </Button>
       </div>

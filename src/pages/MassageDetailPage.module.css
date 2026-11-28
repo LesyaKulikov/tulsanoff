@@ -31,6 +31,10 @@
   text-transform: uppercase;
 }
 
+:global(html[lang^='he']) .title {
+  font-size: clamp(52px, 7.5vw, 112px);
+}
+
 .eyebrow {
   flex: none;
   padding-bottom: 14px;
@@ -298,6 +302,10 @@
   .title {
     font-size: 26px;
     line-height: 1.1;
+  }
+
+  :global(html[lang^='he']) .title {
+    font-size: 30px;
   }
 
   .eyebrow {
