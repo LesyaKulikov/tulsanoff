@@ -60,20 +60,29 @@
   .dots {
     display: flex;
     align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
+    justify-content: space-between;
     gap: 8px;
     margin-top: 12px;
   }
 
+  .dotGroup {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
   .rotationControl {
-    padding: 6px 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
     border: 1px solid var(--glass-edge);
     border-radius: 2px;
     background: transparent;
     color: var(--text);
-    font: inherit;
-    font-size: 13px;
+    cursor: pointer;
   }
 
   .dot {
@@ -87,6 +96,7 @@
     background: rgba(255, 255, 255, 0.3);
     cursor: pointer;
     padding: 0;
+    transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .dotActive::after {
@@ -100,12 +110,23 @@
     animation: dot-progress 5s linear forwards;
   }
 
+  .dotPaused.dotActive::after {
+    animation-play-state: paused;
+  }
+
   :global(html[dir='rtl']) .dotActive::after {
     transform-origin: right center;
   }
 
   @keyframes dot-progress {
     to {
+      transform: scaleX(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dotActive::after {
+      animation: none;
       transform: scaleX(1);
     }
   }

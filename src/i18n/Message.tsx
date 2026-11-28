@@ -20,7 +20,7 @@ export function Message({ id, values }: MessageProps) {
   const raw = resolveMessage(id, intl.locale)
 
   if (typeof raw === 'string' && raw.length > 0) {
-    return <>{intl.formatMessage({ id }, values)}</>
+    return <span data-i18n-id={id}>{intl.formatMessage({ id }, values)}</span>
   }
 
   return <>{id}</>

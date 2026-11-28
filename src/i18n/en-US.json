@@ -488,6 +488,7 @@
   "quiz": {
     "ctaEyebrow": "Match in 30 seconds",
     "heading": "Massage match",
+    "ctaButton": "Massage match",
     "intro": "Answer 3 questions to explore a massage option that may match your preferences.",
     "progress": "Step {current} of {total}",
     "back": "Back",

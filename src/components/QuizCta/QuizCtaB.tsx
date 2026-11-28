@@ -73,7 +73,7 @@ export function QuizCtaB() {
             </p>
             <div>
               <Button variant="primary" onClick={openQuiz} data-test-id="quiz-cta-b-btn">
-                <Message id="quiz.heading" />
+                <Message id="quiz.ctaButton" />
                 <Arrow />
               </Button>
             </div>
