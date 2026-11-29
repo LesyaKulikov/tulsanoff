@@ -83,10 +83,11 @@ html,
 body {
   margin: 0;
   padding: 0;
-  background: var(--bg) url('/tulsanoff/images/background.webp') top / cover no-repeat;
+  background: var(--bg) url('/images/background.webp') top / cover no-repeat;
 }
 
 @media (max-width: 1500px) {
+
   html,
   body {
     background: #0D110C;
@@ -108,7 +109,10 @@ body {
    Each variant pairs a squared display font with a readable body font,
    mirroring the Russian setup (Neutral Face display + Inter body).
    Active variant is chosen by a class on <html>: hefont-1..hefont-4. */
-html[dir='rtl'] { --sans: 'Heebo', system-ui, 'Segoe UI', Roboto, sans-serif; --display: 'Assistant', var(--sans); }
+html[dir='rtl'] {
+  --sans: 'Heebo', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --display: 'Assistant', var(--sans);
+}
 
 /* Language-switch animation variants. The active variant is selected by a
    class on <html> (lang-anim-blur | lang-anim-slide | lang-anim-stagger).
@@ -184,6 +188,7 @@ html:not(.lang-switching) main li {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   html.lang-switching main h1,
   html.lang-switching main h2,
   html.lang-switching main h3,
@@ -278,6 +283,7 @@ button {
    transitions and keyframes (hero crossfades, photo zooms, hover states, the
    tab-underline animation). This is the CSS-side safety net. */
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
