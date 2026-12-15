@@ -12,6 +12,7 @@ const MAP_BRANCH = BRANCHES[0]
 export function ContactsV2() {
   const intl = useIntl()
   const mapTitle = resolveMessage('cta.mapTitle', intl.locale) ?? 'TULSANOFF on Google Maps'
+  const mapLang = intl.locale === 'he-IL' ? 'he' : intl.locale === 'en-US' ? 'en' : 'ru'
 
   return (
     <div className={styles.page} data-test-id="contacts-v2">
@@ -19,7 +20,7 @@ export function ContactsV2() {
         <iframe
           className={styles.mapFrame}
           title={mapTitle}
-          src={`https://www.google.com/maps?q=${MAP_BRANCH.mapQuery}&output=embed`}
+          src={`https://www.google.com/maps?q=${MAP_BRANCH.mapQuery}&output=embed&hl=${mapLang}`}
           loading="lazy"
           referrerPolicy="no-referrer"
         />

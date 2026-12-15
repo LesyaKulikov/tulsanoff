@@ -18,6 +18,7 @@ export function CtaBand() {
   // Use the active locale so the iframe has a descriptive accessible name in
   // both LTR and RTL views.
   const mapTitle = resolveMessage('cta.mapTitle', intl.locale) ?? 'TULSANOFF on Google Maps'
+  const mapLang = intl.locale === 'he-IL' ? 'he' : intl.locale === 'en-US' ? 'en' : 'ru'
 
   // Opacity only: this section wraps a full-viewport map iframe, and
   // animating transform on it is a scroll-jank hotspot.
@@ -42,7 +43,7 @@ export function CtaBand() {
       <iframe
         className={styles.map}
         title={mapTitle}
-        src={`https://www.google.com/maps?q=${MAP_BRANCH.mapQuery}&output=embed`}
+        src={`https://www.google.com/maps?q=${MAP_BRANCH.mapQuery}&output=embed&hl=${mapLang}`}
         loading="lazy"
         referrerPolicy="no-referrer"
         data-test-id="cta-band-map"
