@@ -33,7 +33,7 @@ export function ContactsPage() {
                   </h3>
                   <motion.a
                     className={styles.mapLink}
-                    href={mapsUrl(branch.mapQuery)}
+                    href={mapsUrl(branch)}
                     target="_blank"
                     rel="noopener noreferrer"
                     {...reveal(fadeUp(0.12, { duration: 0.7, distance: 16 }))}

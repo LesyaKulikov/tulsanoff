@@ -31,7 +31,7 @@ export function CtaBand() {
           keyboard users need a way out that does not go through it. */}
       <a
         className={styles.mapSkip}
-        href={mapsUrl(MAP_BRANCH.mapQuery)}
+        href={mapsUrl(MAP_BRANCH)}
         target="_blank"
         rel="noopener noreferrer"
         data-test-id="cta-band-map-skip"

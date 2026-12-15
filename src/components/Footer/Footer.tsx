@@ -75,7 +75,7 @@ export function Footer() {
                   const href =
                     col.kind === 'addresses'
                       ? addressBranch
-                        ? mapsUrl(addressBranch.mapQuery)
+                        ? mapsUrl(addressBranch)
                         : undefined
                       : CONTACT_ROUTES[n]
                   if (href) {

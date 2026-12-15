@@ -75,8 +75,10 @@ export interface Branch {
   nameId: string
   /** Locale id for the street address. */
   addressId: string
-  /** Query string handed to Google Maps. */
+  /** Query string handed to Google Maps embed/search fallback. */
   mapQuery: string
+  /** Exact place URL for outbound links (overrides the search URL). */
+  mapUrl?: string
 }
 
 export const BRANCHES: readonly Branch[] = [
@@ -91,9 +93,10 @@ export const BRANCHES: readonly Branch[] = [
     nameId: 'contacts.branch.1',
     addressId: 'footer.addresses.0',
     mapQuery: 'Mavo+Zeev+5+Ramat+Gan',
+    mapUrl: "https://www.google.com/maps/place/Ze'ev+Alley+5,+Ramat+Gan/@32.0883927,34.8170166,19z/data=!3m1!4b1!4m6!3m5!1s0x151d4bcd37df8baf:0x6c298d3beb9e162!8m2!3d32.0883916!4d34.8176617!16s%2Fg%2F11y_v7dqhj?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
   },
 ]
 
-export function mapsUrl(mapQuery: string): string {
-  return `https://www.google.com/maps/search/?api=1&query=${mapQuery}`
+export function mapsUrl(branch: Pick<Branch, 'mapQuery' | 'mapUrl'>): string {
+  return branch.mapUrl ?? `https://www.google.com/maps/search/?api=1&query=${branch.mapQuery}`
 }

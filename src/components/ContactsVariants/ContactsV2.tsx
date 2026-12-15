@@ -35,7 +35,7 @@ export function ContactsV2() {
           </p>
           <a
             className={styles.mapCta}
-            href={mapsUrl(MAP_BRANCH.mapQuery)}
+            href={mapsUrl(MAP_BRANCH)}
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -65,7 +65,7 @@ export function ContactsV2() {
               </div>
               <a
                 className={styles.mapCta}
-                href={mapsUrl(branch.mapQuery)}
+                href={mapsUrl(branch)}
                 target="_blank"
                 rel="noopener noreferrer"
               >

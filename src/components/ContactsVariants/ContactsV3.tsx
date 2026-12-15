@@ -35,7 +35,7 @@ export function ContactsV3() {
                   </h3>
                   <a
                     className={styles.mapLink}
-                    href={mapsUrl(branch.mapQuery)}
+                    href={mapsUrl(branch)}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
