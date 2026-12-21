@@ -433,6 +433,9 @@
           "1": "sports, Swedish and spa massage",
           "2": "internship · Gil Salam",
           "3": "cosmetic acupuncture"
+        },
+        "tabs": {
+          "about": "about"
         }
       },
       "1": {
@@ -448,6 +451,9 @@
           "1": "classical massage · Newman Center",
           "2": "hatha yoga · Yoga Center Tapas Israel",
           "3": "IQ chair massage · Massage school of Elena Zemskova"
+        },
+        "tabs": {
+          "about": "about"
         }
       },
       "heading": "our masters",

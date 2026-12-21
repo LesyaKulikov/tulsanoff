@@ -111,7 +111,9 @@ function MasterCard({ n, src, reverse, delay }: MasterCardProps) {
               onClick={() => setActive(i)}
               onKeyDown={onKeyDown}
             >
-              <Message id={`aboutPage.masters.tabs.${tab}`} />
+              <Message
+                id={tab === 'about' ? `aboutPage.masters.${n}.tabs.about` : `aboutPage.masters.tabs.${tab}`}
+              />
             </button>
           ))}
         </div>
