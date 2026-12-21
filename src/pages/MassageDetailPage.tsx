@@ -26,9 +26,11 @@ const TABS: TabDef[] = [
   { id: 'benefits', kind: 'cards', count: 4 },
 ]
 
-function TabPanel({ slug, tab }: { slug: string; tab: TabDef }) {
+function TabPanel({ slug, tab, locale }: { slug: string; tab: TabDef; locale: LocaleKey }) {
   const base = `servicesPage.massage.${slug}.content.${tab.id}`
-  const items = Array.from({ length: tab.count }, (_, i) => `${base}.${i}`)
+  const items = Array.from({ length: tab.count }, (_, i) => `${base}.${i}`).filter((id) =>
+    hasMessage(id, locale),
+  )
 
   if (tab.kind === 'prose') {
     return (
@@ -164,7 +166,7 @@ export function MassageDetailPage() {
                       <Message id={`servicesPage.detail.tabs.${tab.id}`} />
                     </h2>
                   </div>
-                  <TabPanel slug={massage.id} tab={tab} />
+                  <TabPanel slug={massage.id} tab={tab} locale={locale} />
                 </motion.article>
               ))}
             </div>
